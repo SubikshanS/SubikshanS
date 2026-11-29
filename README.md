@@ -1,6 +1,6 @@
 # Hi 👋, I'm Subikshan
 
-### First-year CS student from Kerala, India
+### Second year CS student 
 
 - 🔭 Currently working on: **Competitive programming and a Spring Boot project**
 - 🌱 Currently learning: **Spring Boot, data structures & algorithms**
