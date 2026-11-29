@@ -4,7 +4,7 @@
 
 - 🔭 Currently working on: **Competitive programming and a Spring Boot project**
 - 🌱 Currently learning: **Spring Boot, Data structures & algorithms**
-- 🏆 CP profiles: [LeetCode](https://leetcode.com/u/sz2099/) · [CodeChef](https://www.codechef.com/users/kl_99250040741)
+- 🏆 CP profiles: [LeetCode](https://leetcode.com/u/subikshannn/) · [CodeChef](https://www.codechef.com/users/kl_99250040741)
 - 💬 Ask me about: **Data structures and algorithms**
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/subikshan-dev/)
 
