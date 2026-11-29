@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi 👋, I'm Subikshan
 
-<!--
-**SubikshanS/SubikshanS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### First-year CS student from Kerala, India
 
-Here are some ideas to get you started:
+- 🔭 Currently working on: **Competitive programming and a Spring Boot project**
+- 🌱 Currently learning: **Spring Boot, data structures & algorithms**
+- 🏆 CP profiles: **[Codeforces / LeetCode / CodeChef link]**
+- 💬 Ask me about: **[something you actually know]**
+- 📫 Reach me: **[your email]**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages and Tools
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=SubikshanS&show_icons=true)
